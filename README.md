@@ -178,3 +178,4 @@ npm test
 - Real-time event push architecture via Socket.IO
 - Extendable architecture for Redis/JWT/graph visualization in future iterations
 # AI-Powered-Anti-Spoofing-Parametric-Insurance-Platform
+# AI-Powered-Anti-Spoofing-Parametric-Insurance-Platform
